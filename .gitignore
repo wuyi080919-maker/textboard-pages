@@ -1,0 +1,5 @@
+*.db
+*.sqlite
+*.sqlite3
+*数据包*.json
+*backup*.json
